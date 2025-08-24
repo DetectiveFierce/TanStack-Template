@@ -1,0 +1,27 @@
+{
+  "../../../../../../~start/default-client-entry.tsx": {
+    "file": "assets/main-Jfh0Tjkc.js",
+    "name": "main",
+    "src": "../../../../../../~start/default-client-entry.tsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/globals-BT-YqBV7.css"
+    ]
+  },
+  "/home/shared-psychosis/Landing Zone/Sites/TanStack/basic/src/styles/globals.css": {
+    "file": "assets/globals-BT-YqBV7.css",
+    "src": "/home/shared-psychosis/Landing Zone/Sites/TanStack/basic/src/styles/globals.css"
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/index-JMLSh1ym.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "../../../../../../~start/default-client-entry.tsx"
+    ]
+  }
+}
